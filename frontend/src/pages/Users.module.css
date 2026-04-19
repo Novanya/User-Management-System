@@ -1,0 +1,99 @@
+.pageWrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+  font-family: "Roboto", sans-serif;
+}
+
+.container {
+  background-color: #fff;
+  border-radius: 1rem;
+  padding: 2rem;
+  max-width: 900px;
+  width: 100%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+table td {
+  border-bottom: 1px solid #eee;
+  color: rgb(72, 72, 72);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.userTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.userTable th,
+.userTable td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+
+.userTable th {
+  background: #764ba2;
+  color: #fff;
+  font-weight: 600;
+}
+
+.userTable tr {
+  transition: background 0.3s, transform 0.2s;
+}
+
+.userTable tr:hover {
+  background: #f0f0f0;
+  transform: scale(1.01);
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.button {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.edit {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+.edit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.delete {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+.delete:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.buttonGroup button {
+  background-color: rgb(145, 145, 145);
+  margin: 5px;
+  gap: 0.5rem;
+  padding: 0.4rem 0.8rem;
+}
